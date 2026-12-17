@@ -1,0 +1,16 @@
+======================================================================
+  LokaBot Recorder — Patch v5 (Multi-Platform Inline + Realtime 1 Detik)
+======================================================================
+
+Pembaruan di Patch v5:
+1. Sinkronisasi penuh multi-platform ke Bot Telegram (chat & tombol inline):
+   - Tombol inline picker 10 platform (TikTok, YouTube, Twitch, Kick,
+     Facebook, Instagram, Bilibili, Bigo, Shopee, Custom URL).
+   - Tombol & perintah /check [platform] @user/url untuk cek live.
+2. Realtime Status (update otomatis setiap 1 detik setelah memilih Rekam):
+   - Di Telegram: pesan status & timer detik berjalan di-edit otomatis
+     tiap 1 detik sampai rekaman selesai/dihentikan.
+   - Di Web Panel: panel Realtime Status Rekaman muncul otomatis saat ada
+     tugas aktif dan memperbarui jam/timer tiap 1 detik.
+
+Kompatibel untuk instalasi v1, v2, v3, maupun v4 tanpa setup ulang.
